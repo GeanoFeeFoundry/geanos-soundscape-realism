@@ -23,14 +23,16 @@ Bring your scenes to life with distinct acoustic signatures.
 
 ### 🎚️ Enhanced Volume Control
 - **Custom Easing:** Replaces Foundry's default volume logic with a smooth, distance-based linear falloff.
-- **Seamless Fades:** Sounds fade out naturally as you move away, preventing abrupt cut-offs at the maximum radius.
 - **Auto-Config:** New Ambient Sounds automatically have "Constrained by Walls" unchecked, allowing SoundScape's superior occlusion engine to take over immediately.
 
-## 🚀 Getting Started
+## 🚀 Installation
 
-1.  **Install & Enable:** Activate the module in your world.
-2.  **Occlusion:** Just place walls and lights as usual. Ambient Sounds will automatically interact with them.
-3.  **Reverb:**
+- **Manifest URL**: `https://github.com/GeanoFee/geanos-soundscape-realism/releases/latest/download/module.json` within Foundry's "Install Module" window.
+
+## 🎮 Usage
+
+1.  **Occlusion:** Just place walls and lights as usual. Ambient Sounds will automatically interact with them.
+2.  **Reverb:**
     - Create a **Region** (Draw Tool).
     - Double-click to open **Region Configuration**.
     - Go to the **"SoundScape"** tab.
@@ -42,4 +44,5 @@ Bring your scenes to life with distinct acoustic signatures.
 - **Web Audio API Graph Injection:** Safely injects nodes into Foundry's audio chain (`GainNode` -> `OcclusionFilter` -> `ReverbSend`).
 - **Zero-Latency Worker:** Occlusion math runs on a separate thread to ensure 60FPS canvas rendering.
 - **Reactive UI:** Native hook integration compatible with Foundry V12+.
+
 
