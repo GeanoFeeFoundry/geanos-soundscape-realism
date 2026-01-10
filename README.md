@@ -2,7 +2,7 @@
 
 **Immersive Audio Engine for Foundry VTT**
 
-Geano's SoundScape Realism completely overhauls the Foundry VTT audio engine to provide realistic, real-time acoustic simulation. By leveraging the Web Audio API and multithreaded Raycasting, it delivers studio-quality environmental effects without performance cost.
+Geano's SoundScape Realism overhauls the FoundryVTT audio engine to provide realistic, real-time acoustic simulation. By leveraging the Web Audio API and multithreaded Raycasting, it delivers studio-quality environmental effects without performance cost.
 
 ## 🌟 Key Features
 
@@ -44,5 +44,6 @@ Bring your scenes to life with distinct acoustic signatures.
 - **Web Audio API Graph Injection:** Safely injects nodes into Foundry's audio chain (`GainNode` -> `OcclusionFilter` -> `ReverbSend`).
 - **Zero-Latency Worker:** Occlusion math runs on a separate thread to ensure 60FPS canvas rendering.
 - **Reactive UI:** Native hook integration compatible with Foundry V12+.
+
 
 
