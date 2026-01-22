@@ -45,5 +45,6 @@ Bring your scenes to life with distinct acoustic signatures.
 - **Zero-Latency Worker:** Occlusion math runs on a separate thread to ensure 60FPS canvas rendering.
 - **Reactive UI:** Native hook integration compatible with Foundry V12+.
 
-
-
+---
+## License
+This module is licensed under the [MIT License](LICENSE).
